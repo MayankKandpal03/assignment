@@ -53,7 +53,7 @@ based on the loan amount, annual interest rate, and tenure.
    Alternatively, use the URL displayed in the terminal.
 
 ### Live Demo
-This application is hosted on vercel: 
+This application is hosted on vercel: https://assignment-ten-amber.vercel.app/
 
 ## Disclaimer
 
